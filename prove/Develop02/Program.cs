@@ -4,7 +4,7 @@ using System.Collections.Generic;
 class Program
 {
     // List of prompts available for the journal
-    private static List<string> _prompts = new List<string>
+    public static List<string> _prompts = new List<string>
     {
         "Who was the most interesting person I interacted with today?",
         "What was the best part of my day?",
